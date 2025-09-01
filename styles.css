@@ -1,0 +1,194 @@
+/*
+  Paleta: Laranja + Branco
+  Laranja principal: #FF6A00
+  Laranja claro: #FFA24A
+*/
+
+:root {
+  --orange-600: #ff6a00;
+  --orange-500: #ff7a1a;
+  --orange-300: #ffa24a;
+  --bg-gradient: linear-gradient(135deg, var(--orange-500) 0%, var(--orange-600) 60%);
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --white: #ffffff;
+  --shadow: 0 10px 25px rgba(0,0,0,0.08), 0 4px 10px rgba(0,0,0,0.05);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: var(--bg-gradient);
+}
+
+.auth-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Painel de marca (lado esquerdo) */
+.brand-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  color: var(--white);
+}
+
+.brand-content {
+  text-align: center;
+  max-width: 420px;
+}
+
+.logo-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  color: var(--orange-600);
+  font-weight: 800;
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.brand-title {
+  margin: 0 0 8px;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.brand-subtitle {
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Painel do formulário (lado direito) */
+.form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  background: var(--white);
+}
+
+.form-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 32px;
+}
+
+.form-title {
+  margin: 0 0 16px;
+  font-size: 28px;
+}
+
+.auth-form {
+  display: grid;
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+label {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  font-size: 15px;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+input::placeholder {
+  color: #97a3b6;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--orange-500);
+  box-shadow: 0 0 0 4px rgba(255, 122, 26, 0.15);
+}
+
+.primary-button {
+  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px 16px;
+  background: var(--orange-600);
+  color: var(--white);
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform .06s ease, filter .2s ease, box-shadow .2s ease;
+  box-shadow: 0 6px 16px rgba(255, 106, 0, 0.25);
+}
+
+.primary-button:hover {
+  filter: brightness(1.05);
+}
+
+.primary-button:active {
+  transform: translateY(1px);
+}
+
+.switch-text {
+  margin: 16px 0 0;
+  text-align: center;
+  color: var(--muted);
+}
+
+.link-button {
+  color: var(--orange-600);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.link-button:hover {
+  border-bottom-color: var(--orange-300);
+}
+
+/* Responsivo */
+@media (max-width: 940px) {
+  .auth-layout {
+    grid-template-columns: 1fr;
+  }
+  .brand-panel {
+    min-height: 220px;
+  }
+}
+
+

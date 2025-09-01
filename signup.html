@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tixio — Cadastro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <main class="auth-layout">
+      <section class="brand-panel">
+        <div class="brand-content">
+          <div class="logo-circle">T</div>
+          <h1 class="brand-title">Tixio</h1>
+          <p class="brand-subtitle">Crie sua conta gratuitamente</p>
+        </div>
+      </section>
+
+      <section class="form-panel">
+        <div class="form-card">
+          <h2 class="form-title">Criar conta</h2>
+          <form class="auth-form" action="#" method="post">
+            <div class="field">
+              <label for="name">Nome</label>
+              <input id="name" name="name" type="text" placeholder="Seu nome" required />
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" placeholder="seu@email.com" required />
+            </div>
+
+            <div class="field">
+              <label for="password">Senha</label>
+              <input id="password" name="password" type="password" placeholder="Crie uma senha" minlength="6" required />
+            </div>
+
+            <div class="field">
+              <label for="confirm">Confirmar senha</label>
+              <input id="confirm" name="confirm" type="password" placeholder="Repita a senha" minlength="6" required />
+            </div>
+
+            <button class="primary-button" type="submit">Cadastrar</button>
+          </form>
+
+          <p class="switch-text">
+            Já tem uma conta?
+            <a class="link-button" href="index.html">Entrar</a>
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+  </html>
+
+
